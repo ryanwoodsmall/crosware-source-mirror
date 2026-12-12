@@ -206,6 +206,9 @@
 	path = tinyssh/git
 	url = https://github.com/janmojzis/tinyssh.git
 	branch = master
+# XXX - game of trees has switched over to SHA-256
+# XXX - a bunch (all?) of their servers have dropped support for SHA-1
+# XXX - so this doesn't work anymore
 #[submodule "got/git"]
 #	path = got/git
 ##	#url = https://git.gameoftrees.org/got-portable.git
