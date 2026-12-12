@@ -206,13 +206,14 @@
 	path = tinyssh/git
 	url = https://github.com/janmojzis/tinyssh.git
 	branch = master
-[submodule "got/git"]
-	path = got/git
-	#url = https://git.gameoftrees.org/got-portable.git
-	#url = ssh://anonymous@got.gameoftrees.org/got-portable.git
-	url = https://repo.or.cz/got-portable.git
-	#url = https://codeberg.org/stsp/got-portable
-	branch = main
+#[submodule "got/git"]
+#	path = got/git
+##	#url = https://git.gameoftrees.org/got-portable.git
+##	#url = ssh://anonymous@got.gameoftrees.org/got-portable.git
+##	#url = https://repo.or.cz/got-portable.git
+##	#url = https://codeberg.org/stsp/got-portable
+#	url = https://codeberg.org/gameoftrees/got-portable.git
+#	branch = main
 [submodule "ag/git"]
 	path = ag/git
 	url = https://github.com/ggreer/the_silver_searcher.git
